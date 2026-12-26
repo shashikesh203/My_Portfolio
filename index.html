@@ -1,266 +1,171 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="/index.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-  </head>
-  <body>
-      <div class="rounded-3xl bg-[#1c1d21] pb-5 mx-4 sm:mx-12">
-        <nav class=" p-3 sticky rounded-xl">
-          <div class="container mx-auto flex justify-between items-center">
-            <div class="text-white text-lg font-semibold bg-red-500 px-3 py-1 rounded-3xl sm:ms-3">S</div>
-            <div class="hidden md:flex space-x-4">
-              <a href="#About" class="text-gray-300 hover:text-white pe-12">About</a>
-              <a href="#Project" class="text-gray-300 hover:text-white pe-12">Project</a>
-              <a href="#Education" class="text-gray-300 hover:text-white pe-12"
-                >Education</a
-              >
-              <a href="#Contact" class="text-gray-300 hover:text-white pe-12">Contact</a>
-            </div>
-            <div class="md:hidden">
-              <button id="menu-btn" class="text-gray-300 focus:outline-none">
-                <svg
-                  class="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M4 6h16M4 12h16m-7 6h7"
-                  ></path>
-                </svg>
-              </button>
-            </div>
-          </div>
-          <div id="menu" class="hidden md:hidden flex flex-col space-y-2 mt-2">
-            <a id="about" href="#About" class="text-gray-300 hover:text-white">About</a>
-            <a id="project" href="#Project" class="text-gray-300 hover:text-white">Project</a>
-            <a id="education" href="#Education" class="text-gray-300 hover:text-white">Education</a>
-            <a id="contact" href="#Contact" class="text-gray-300 hover:text-white">Contact</a>
-          </div>
-        </nav>
-
-      <!-- About me Section -->
-
-
-        <div class="text-[#ffffff]" id="About">
-          <div class="pt-4 sm:flex sm:pt-4 ">
-            <div class="p-2 pt-4 mx-2 rounded-md bg-[#1c1d21] box sm:ms-10 sm:px-8 sm:rounded-md sm:mx-2">
-              <p class="font-bold italic text-blue-500">Hello !!!</p>
-              <h1 class="text-4xl font-bold">I'm Shashikesh</h1>
-              <h1 class="text-4xl font-bold mb-2">Kumar Mishra</h1>
-              <span class="text-sm font-bold bg-blue-500 px-2 py-1">
-                Full Stack Web Developer
-              </span>
-              <p class="mt-2 italic">
-                I am currently pursuing my Bachelor's degree at the University Institute of Technology, Burdwan, located in West Bengal. I also serve as the Placement Coordinator for the Batch of 2021-25 at my college.
-              </p>
-              <p class="italic">
-                <span class="text-green-500 font-bold sm:py-12 ">Skills I Have</span> :- C , C++ , Java ,DSA , HTML , CSS , JavaScript , React , Node.js ,
-                ExpressJS , Mongoose , Tailwind CSS , Bootstrap , Git & GitHub ,
-                JIRA , Bitbucket , TypeScript.
-              </p>
-            </div>
-            <div class="text-center pb-2 px-4 sm:ps-0 sm:bg-[#1c1d21] box   sm:w-1/2 sm:pb-2 sm:mx-10 sm:pt-0">
-              <img
-               src="/shashiImage.jpg"
-               alt="not found"
-               class="rounded-[10%] sm:rounded  pt-2 w-96  h-64 sm:h-64 sm:w-96 sm:px-0 sm:pt-0 "
-             />
-             <p class="font-bold pt-2">Student at UIT, Burdwan</p>
-              <p class="font-bold">
-                <span class="text-green-400">Batch </span>:-<span
-                  class="text-red-500"
-                >
-                  2021-25</span
-                >
-              </p>
-           </div>
-          </div>
-        </div>
-      
-
-           <!-- Project section  -->
-      <div class=" mx-2 mt-4 rounded-md text-[#ffffff] bg-[#1c1d21] box  sm:mx-10 sm:mt-5" id="Project">
-        <div class="  ">
-          <p
-            class="text-center font-bold text-4xl italic pt-6 sm: text-center font-bold text-4xl italic"
-          >
-            Project 2024
-          </p>
-        </div>
-          <a href="https://bitbucket.org/developer-software-12/workspace/repositories/">
-            <div class="grid grid-cols-1 p-8 sm:grid-cols-3 sm:pt-5 sm:mx-2   sm:rounded-md ">
-              <div class=" p-4 rounded-2xl my-2 sm:p-4 bg-[#1c1d21] box   sm:m-2 ">
-                <img
-                  src="/Resume_Generator_Image.jpg"
-                  class="h-60 w-100 my-6 rounded-md sm:h-60 w-80 mb-2 rounded-md"
-                />
-                <p><span class="text-blue-500 ">Project Name:</span> <span class="text-green-500 italic">Resume Generator</span></p>
-                <p class="my-2 pe-12 sm: mt-2 italic hidden sm:block">
-                  Students can use it to store their career information and generate a resume based on the saved details.
-                </p>
-              </div>
-          </a>
-          <a href="https://github.com/shashikesh203/restaurantsApp">
-            <div class=" p-4 rounded-2xl my-2 sm:p-4 bg-[#1c1d21] box  sm:m-2 sm:rounded-2xl">
-              <img
-                src="/Food_App_Image.jpg"
-                class="h-60 w-100 my-6 rounded-md sm:h-60 w-80 mb-2 rounded-md"
-              />
-              <p><span class="text-blue-500">Project Name:</span> <span class="text-green-500 italic">Food delivery</span></p>
-              <p class="my-2 pe-12 sm: mt-2 italic hidden sm:block">
-                You can order Food on that website and you get the delivery under 20
-                min.
-              </p>
-            </div>
-          </a>
-          <a href="https://github.com/shashikesh203/Portfolio-2024">
-            <div class=" p-4 rounded-2xl my-2 bg-[#1c1d21] box sm:p-4  sm:m-2 sm:rounded-2xl">
-              <img
-                src="/My_Portfolio.png"
-                class="h-60 w-100 my-6 rounded-md sm:h-60 w-80 mb-2 rounded-md"
-              />
-              <p><span class="text-blue-500">Project Name:</span> <span class="text-green-500 italic">My Portfolio</span></p>
-              <p class="my-2 pe-12 sm: mt-2 italic hidden sm:block">
-                  It is my-portfolio. You can check it on GitHub or LinkedIn
-              </p>
-            </div>
-          </a>
-        </div>
-      </div>
-
-       <!-- // EDUCATION section -->
- <div class="text-[#ffffff]  py-5" id="Education">
-  <div class="grid grid-cols-1 px-2 mx-2 pt-10 rounded-md  box sm:mx-10  sm:grid-cols-2 sm:pt-1">
-    <div class=" sm:pt-24 sm:ps-10">
-      <h1 class="text-4xl font-bold mb-4 text-[#eb8f34]">EDUCATION</h1>
-      <p
-        class="border py-1 bg-blue-900 mr-28 mb-4 sm:border py-1 bg-blue-900 mr-52 mb-4 "
-      ></p>
-      <p class="italic">
-        I had done my Secondary Education from Mahatma Gandhi Sikshan
-        Sansthan which is affliated by Central Board of Secondary Education
-        with a aggregate marks of 76.2% in the year 2018 then after I had
-        done my Intermediate from A.N College, Patna which is affliated by
-        Bihar School Examination Board with a aggregate marks 72.8% in the
-        year 2020 and Currently I am pursing Bachelor Degree in Computer
-        Science Engineering from University Institute of Technology,
-        Burdwan.
-      </p>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shashikesh Kumar Mishra | Software Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#about">Shashikesh</a>
+    <button id="btn" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div id="menu">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
     </div>
-    <div class="py-10  sm:py-10 sm:px-20 italic">
-      <div>
-        <p class="font-bold text-[#e534eb]">Secondary Education</p>
-        <p>School Name: Mahatma Gandhi Sikshan Sansthan</p>
-        <p>Marks: 76.2%</p>
-        <p>Batch: 2018</p>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="hero" id="about">
+    <div>
+      <h1>Shashikesh Kumar Mishra</h1>
+      <p class="lead">Software Engineer building scalable web applications, microservices and AI-powered products. I work across the stack with TypeScript, React, Next.js, Node.js and Spring Boot, and build RAG pipelines and AI agents with LangChain and LangGraph. My experience spans task management platforms, school ERP systems and ETL pipelines, backed by hands-on work with Docker and Redis.</p>
+      <div class="actions">
+        <a class="btn main" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/shashikesh203">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/shashikesh-kumar-mishra-41a989257">LinkedIn</a>
       </div>
-      <div>
-        <p class="font-bold mt-6 text-[#e534eb]">Intermediate Education</p>
-        <p>College Name: A.N College, Patna</p>
-        <p>Stream: PCM</p>
-        <p>Marks: 72.8%</p>
-        <p>Batch: 2018-20</p>
+    </div>
+    <div class="photo">SKM<img src="/shashikesh_portfolio_image.jpeg" alt="Shashikesh Kumar Mishra" onerror="this.remove()"></div>
+  </div>
+
+  <div class="flow">
+    <div class="node"><b>Interface</b>React, Next.js, TypeScript, Tailwind CSS</div>
+    <div class="node"><b>Services</b>Node.js, Express, Spring Boot, KrakenD</div>
+    <div class="node"><b>Data</b>PostgreSQL, MongoDB, MySQL, Redis</div>
+    <div class="node"><b>AI</b>LangChain, LangGraph, RAG, AI agents</div>
+  </div>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <div><h3>Keross R&amp;D</h3><p class="when">March 2026 to present</p></div>
+      <div><b>Software Engineer</b>
+        <ul>
+          <li>Engineered a task management platform delivering 5+ core capabilities, including task assignment, project tracking, resource utilisation and role-based access control.</li>
+          <li>Built ETL pipelines that bring data from external services into the platform.</li>
+          <li>Improved usability and data access by implementing complex frontend queries and UI enhancements across multiple task workflows.</li>
+          <li>Contributed to Nexicron AI-Hub, a visual platform for building custom AI workflows on a canvas, with configurable agents and tools, MCP server integrations and LangChain/LangGraph orchestration.</li>
+        </ul>
       </div>
-      <div>
-        <p class="font-bold mt-6 text-[#e534eb]">Bachelor Degree</p>
-        <p>From University Institute of Technology, Burdwan</p>
-        <p>Stream: CSE</p>
-        <p>Marks: 73.83%</p>
-        <p>Batch: 2021-25</p>
+    </div>
+    <div class="job">
+      <div><h3>zeepty</h3><p class="when">April to November 2025</p></div>
+      <div><b>SDE Intern</b>
+        <ul>
+          <li>Developed scalable, maintainable applications with Next.js, TypeScript, Tailwind CSS and microservices, following clean architecture and responsive design.</li>
+          <li>Created reusable UI components for use across the applications.</li>
+          <li>Built and automated ETL workflows using Apache Airflow, PostgreSQL and Python.</li>
+          <li>Integrated Google Analytics events and collaborated with cross-functional teams.</li>
+        </ul>
       </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>School Management System</h3>
+        <p class="when">November 2025 to August 2026</p>
+        <p>An end-to-end school ERP that brings academics, administration and parent communication together on web and Android.</p>
+        <ul>
+          <li>Designed role-based web and Android applications for students, teachers, staff and parents.</li>
+          <li>Built geo-attendance and exam and result management modules.</li>
+          <li>Delivered fee and payment management, notices and push notifications.</li>
+          <li>Enabled PTM scheduling, meetings and live classes.</li>
+          <li>Added homework and notes to support day-to-day classroom work.</li>
+        </ul>
+        <p><a href="https://school-web-frontend-puce.vercel.app/">Open live app</a></p>
+      </article>
+      <article class="card">
+        <h3>NewsSense AI</h3>
+        <p class="when">December 2025 to present</p>
+        <p>A Retrieval-Augmented Generation (RAG) system that answers natural-language questions over a news corpus with context-aware responses.</p>
+        <ul>
+          <li>Built the Node.js REST API around a complete RAG pipeline.</li>
+          <li>Implemented document ingestion and embedding generation, with a vector database for semantic search.</li>
+          <li>Integrated Google Gemini to generate answers from the top-K retrieved documents.</li>
+          <li>Used Redis for session-based chat memory.</li>
+          <li>Logged interactions in PostgreSQL/MySQL for analytics and monitoring.</li>
+          <li>Containerised the backend with Docker Compose and documented the APIs with Postman/Swagger.</li>
+        </ul>
+        <p><a href="https://github.com/shashikesh203/NewsSense-AI">View code</a></p>
+      </article>
+      <article class="card">
+        <h3>LinkedIn Post Scheduler</h3>
+        <p>An event-driven application that lets users write LinkedIn posts now and have them published automatically at a chosen time.</p>
+        <ul>
+          <li>Designed separate API and worker services, decoupling scheduling from publishing.</li>
+          <li>Implemented delayed delivery with RabbitMQ message expiry and dead-letter exchanges.</li>
+          <li>Published due posts through the LinkedIn API.</li>
+          <li>Tracked each post’s status in PostgreSQL and guarded against processing it twice.</li>
+          <li>Built a React and TypeScript interface with form validation.</li>
+        </ul>
+        <p><a href="https://github.com/shashikesh203/Link-Post-Scheduler">Frontend code</a> &nbsp; <a href="https://github.com/shashikesh203/Link-Post-Scheduler-core">Backend code</a></p>
+      </article>
+      <article class="card">
+        <h3>Dotlinker</h3>
+        <p>A full-stack healthcare appointment platform that gives patients and doctors their own secure booking workflows.</p>
+        <ul>
+          <li>Implemented JWT authentication with role-based access for doctors and patients.</li>
+          <li>Enabled patients to browse doctors, book appointments and cancel them.</li>
+          <li>Gave doctors a view of their appointments with status updates.</li>
+          <li>Added profile photo upload, request validation and central error handling.</li>
+          <li>Built with a Next.js frontend and a Node.js, Express and MongoDB backend.</li>
+        </ul>
+        <p><a href="https://github.com/shashikesh203/dotlinker">Frontend code</a> &nbsp; <a href="https://github.com/shashikesh203/dotlinker-core">Backend code</a></p>
+      </article>
+      <article class="card">
+        <h3>Resume Generator</h3>
+        <p class="when">April to June 2024</p>
+        <p>A resume builder that turns saved career details into a personalised, ready-to-share PDF.</p>
+        <ul>
+          <li>Secured user accounts with JWT and bcrypt authentication.</li>
+          <li>Designed profile management with structured storage for education, experience and projects.</li>
+          <li>Used Puppeteer and Handlebars for dynamic server-side rendering.</li>
+          <li>Generated PDF resumes directly from each user’s data.</li>
+        </ul>
+        <p><a href="https://bitbucket.org/developer-software-12/workspace/repositories/">View code</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl><dt>Languages</dt><dd>C, C++, Java, JavaScript, TypeScript, SQL</dd></dl>
+    <dl><dt>Frontend and backend</dt><dd>HTML, CSS, Tailwind CSS, React, Next.js, Node.js, Express, Mongoose, Spring Boot</dd></dl>
+    <dl><dt>AI</dt><dd>Gemini API, prompt engineering, RAG, embeddings, vector databases, LangChain, LangGraph, AI agents, tool calling, LangSmith, LLM evaluation</dd></dl>
+    <dl><dt>Cloud and infrastructure</dt><dd>AWS (S3, SES, SNS, IAM, EC2, ECR), Docker, Kafka, RabbitMQ, Redis, KrakenD, Razorpay</dd></dl>
+    <dl><dt>Tools</dt><dd>Git, Bitbucket, Postman, Asana</dd></dl>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <dl><dt>2021 to 2025</dt><dd>B.E. in Computer Science, University Institute of Technology, Burdwan. CGPA 8.02. Placement Coordinator for the 2021–25 batch.</dd></dl>
+    <dl><dt>2018 to 2020</dt><dd>Intermediate (PCM), A.N. College, Patna. Bihar School Examination Board, 72.8%.</dd></dl>
+    <dl><dt>2018</dt><dd>Secondary, Mahatma Gandhi Sikshan Sansthan. CBSE, 76.2%.</dd></dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p class="lead">Email me about roles, projects or collaborations.</p>
+    <div class="actions">
+      <a class="btn main" href="mailto:mishrashashikesh2125kr@gmail.com">mishrashashikesh2125kr@gmail.com</a>
+      <a class="btn" href="tel:+918340728929">8340728929</a>
     </div>
   </div>
-</div>
- <!-- Contact Section -->
- <div class=" mx-2 rounded-md text-[#ffffff] bg-[#1c1d21] box sm:mx-10 sm:my-10 sm:py-8 sm:rounded-md" id="Contact">
-  <div class="py-6  sm:mx-10">
-    <h1 class="text-center font-bold text-4xl">GET IN TOUCH</h1>
-    <p class="text-center italic font-bold text-blue-400 text-sm py-2">
-      Let's Work Together
-    </p>
-  </div>
-  <div class="grid grid-cols-1 sm:grid-cols-4  sm:mx-10 ">
-    <div class="mb-12 text-center  sm:text-center">
-      <p class="px-56 text-5xl sm:px-36 text-5xl"><FaPhoneVolume /></p>
-      <i class="fa fa-phone" style="font-size:48px;color:white"></i>
-      <p class="py-2 font-bold">&nbsp;&nbsp;Phone & Mobile</p>
-      <p>8340728929</p>
-      <p>8340728929</p>
-    </div>
-    <div class="mb-12 text-center sm:text-center">
-      <p class="sm:px-28 sm:ps-28"><i class="fa fa-envelope" style="font-size:48px;color:white marg 4px"></i></p>
-      <p class="py-2 sm:ps-5 font-bold sm:py-2">Email</p>
-      <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;uitshashikesh@gmail.com</p>
-      <p>&nbsp;&nbsp;&nbsp;&nbsp;shashikesh123xyz@gmail.com</p>
-    </div>
+</footer>
 
-    <div class="mb-12 text-center sm:text-center">
-      <!-- <p class="px-60 text-5xl sm:px-36 text-5xl"><FiInstagram /></p> -->
-      <p class="sm:px-28"><i class="fa fa-instagram" style="font-size:48px;color:white"></i></p>
-      <p class="py-2 sm:ps-5 font-bold">Instagram</p>
-      <p class="sm:ps-4">shashikesh_kumar_mishra</p>
-      <p class="sm:ps-4">shashikesh_kumar_mishra</p>
-    </div>
-
-    <div class="mb-12 text-center sm:text-center">
-      <p class="px-60 text-5xl sm:px-36 text-5xl"><FaMapMarkerAlt /></p>
-      <p class="sm:px-28"><i class="fa fa-map-marker" style="font-size:48px;color:white"></i></i></p>
-      
-      <p class="py-2 font-bold">Address</p>
-      <p>Burdwan,West Bengal</p>
-      <p>Pincode :- 713101</p>
-    </div>
-  </div>
-  <div class="pt-6  sm:mx-10">
-    <p class="border pt-1 bg-blue-400 mx-12 rounded-md"></p>
-    <p class="text-2xl text-center text-red-500 italic py-2 sm:text-2xl">
-      Shashikesh Kumar Mishra
-    </p>
-    <p class="border pt-1 bg-blue-400 mx-12 rounded-md"></p>
-    <p class="text-center font-semibold italic text-2xl py-10">
-      Portfolio 2024
-    </p>
-  </div>
-</div>
-</div>
-
-
-        <!-- vjkjd -->
-      </div>
-   
-    <script>
-      const menuBtn = document.getElementById("menu-btn");
-      const menu = document.getElementById("menu");
-      const about = document.getElementById("about");
-      const education = document.getElementById("education");
-      const contact = document.getElementById("contact");
-      const project = document.getElementById("project");
-
-      menuBtn.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
-      });
-      about.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
-      });
-      contact.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
-      });
-      education.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
-      });
-      project.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
-      });
-    </script>
-  </body>
+<script src="index.js"></script>
+</body>
 </html>
